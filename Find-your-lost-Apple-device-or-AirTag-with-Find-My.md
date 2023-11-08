@@ -41,6 +41,12 @@ If you're part of a Family Sharing group, you can use Find My on a family member
 
 [Learn how to find a family member's device >](https://support.apple.com/en-lb/guide/iphone/iph6231f621a/ios)
 
+ # VIDEO Of Find your lost Apple device or AirTag with Find My:
+<div align="left">
+     <a href="https://www.youtube.com/watch?v=tOWk1TBq-Ek&ab_channel=AppleSupport">
+        <img src="https://img.youtube.com/vi/tOWk1TBq-Ek&ab_channel=AppleSupport/0.jpg" style="width:100%;">
+     </a>
+</div>
 
 
 
