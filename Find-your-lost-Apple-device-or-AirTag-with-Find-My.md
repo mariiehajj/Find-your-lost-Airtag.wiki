@@ -35,7 +35,7 @@ You can find your device, mark it as lost, or erase it remotely at [iCloud.com/f
 * When you're using iCloud.com/find, you can't find your device's location if it's powered off, the battery has run out, or more than 24 hours has passed since its last location was sent to Apple.
 [Learn more about Find Devices On iClouds.com](https://support.apple.com/en-lb/guide/icloud/mm6b1aa045/icloud)
 
-## Use a family member's device
+### Use a family member's device
 
 If you're part of a Family Sharing group, you can use Find My on a family member's device. After you share your location with your family members, your devices are listed in their Find My app under Devices.
 
